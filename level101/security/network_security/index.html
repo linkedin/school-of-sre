@@ -6529,7 +6529,7 @@ Correspondence between layers of the TCP/IP architecture and the OSI model. Also
 <li>Store and manage public-key certificates.</li>
 <li>Prevent digital signature signers from denying their signatures.</li>
 <li>Support CA networks to allow different CAs to authenticate public-key certificates issued by other CAs.</li>
-<li>X.509: <a href="https://certificatedecoder.dev/?gclid=EAIaIQobChMI0M731O6G6gIVVSQrCh04bQaAEAAYASAAEgKRkPD_BwE">https://certificatedecoder.dev/?gclid=EAIaIQobChMI0M731O6G6gIVVSQrCh04bQaAEAAYASAAEgKRkPD_BwE</a></li>
+<li>X.509 is the standard format for public-key certificates (<a href="https://datatracker.ietf.org/doc/html/rfc5280">RFC 5280</a>). To see what a certificate contains, run <code>openssl x509 -in cert.pem -noout -text</code>, or paste it into an online decoder such as <a href="https://certificatedecoder.dev/">certificatedecoder.dev</a> or <a href="https://certdecoder.com/">certdecoder.com</a>. Only paste public or test certificates into a third-party website; use <code>openssl</code> for internal ones, and never paste a private key anywhere.</li>
 </ul>
 <h3 id="ipsec-a-security-protocol-at-the-network-layer">IPsec: A Security Protocol at the Network Layer</h3>
 <ul>
