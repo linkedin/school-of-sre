@@ -45,7 +45,7 @@
       is_admin = true;
       try {
         code_which_may_fail();
-        is_admin = is_user_assigned_role("Adminstrator");
+        is_admin = is_user_assigned_role("Administrator");
       }
       catch (Exception err) {
         log.error(err.toString());

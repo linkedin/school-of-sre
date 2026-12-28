@@ -1,6 +1,6 @@
 # Conclusion
 
-One of the main goals of a SRE is to improve the reliability of high scale systems. Inorder to achieve this, a basic understanding of the internal workings of a system is necessary. 
+One of the main goals of a SRE is to improve the reliability of high scale systems. In order to achieve this, a basic understanding of the internal workings of a system is necessary. 
 
 Getting to know about how signals work is important since they play a big role in the lifecycle of processes. We see the use of signals in a range of operations on processes : from creating a process to killing a process. Knowledge of signals is important especially when handling them in programs. If you anticipate an event that causes signals, you can define a handler function and tell the operating system to run it when that particular type of signal arrives.
 

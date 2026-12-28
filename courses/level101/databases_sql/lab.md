@@ -92,7 +92,7 @@ _Workshop 2: Use explain and explain analyze to profile a query, identify and ad
 
 ```shell
 # View all indexes on table 
-# (\G is to output horizontally, replace it with a ; to get table output)
+# (\G is to output vertically, replace it with a ; to get table output)
 
 mysql> SHOW INDEX FROM employees FROM employees\G
 *************************** 1. row ***************************

@@ -330,4 +330,4 @@ The reset master command resets the position of the binary log to initial. It ca
 #### Further Reading
 
 - [More applications of Replication](https://dev.mysql.com/doc/refman/8.0/en/replication-solutions.html)
-- [Automtaed Failovers using MySQL Orchestrator](https://github.com/openark/orchestrator/tree/master/docs)
+- [Automated Failovers using MySQL Orchestrator](https://github.com/openark/orchestrator/tree/master/docs)

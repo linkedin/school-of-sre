@@ -79,7 +79,7 @@ and system utilities. The Linux kernel was independently developed and
 released by Linus Torvalds. The Linux kernel is free and open-source (See 
 [https://github.com/torvalds/linux](https://github.com/torvalds/linux)).
 
-Linux is a kernel and not a complete operating system. Linux kernel is combined with GNU system to make a complete operating system. Therefore, Linux-based operating systems are also called as GNU/Linux systems. GNU is an extensive collection of free softwares like compiler, debugger, C library etc. (See
+Linux is a kernel and not a complete operating system. Linux kernel is combined with GNU system to make a complete operating system. Therefore, Linux-based operating systems are also called as GNU/Linux systems. GNU is an extensive collection of free software like compiler, debugger, C library etc. (See
 [Linux and the GNU  System](https://www.gnu.org/gnu/linux-and-gnu.en.html))
 
 History of Linux -
@@ -90,7 +90,7 @@ History of Linux -
 A Linux distribution (_distro_) is an operating system based on
 the Linux kernel and a package management system. A package management
 system consists of tools that help in installing, upgrading,
-configuring and removing softwares on the operating system.
+configuring and removing software on the operating system.
 
 Software are usually adopted to a distribution and are packaged in a
 distro-specific format. These packages are available through a distro-specific 

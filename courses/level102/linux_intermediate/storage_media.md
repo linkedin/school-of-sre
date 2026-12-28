@@ -35,7 +35,7 @@ Below are the most popularly used file systems:
 
 We will try to create an *ext4* file system which is linux native fs using [*<u>mkfs</u>*](https://man7.org/linux/man-pages/man8/mkfs.8.html).
 
-**Discalimer: Run this command on empty disk as this will wipe out the existing data.**
+**Disclaimer: Run this command on empty disk as this will wipe out the existing data.**
 
 ![](images/image10.png)
 
@@ -318,7 +318,7 @@ Number Major Minor RaidDevice State
 
 1 8 49 1 active sync /dev/sdb1
 ```
-Incase of a missing disk in the above example, the State of the raid would be ‘dirty’ and Active Devices and Working Devices would be reduced to one. One of the entries(either /dev/sda1 or /dev/sdb1 depending on the missing disk) would have their RaidDevice changed to faulty.
+In case of a missing disk in the above example, the State of the raid would be ‘dirty’ and Active Devices and Working Devices would be reduced to one. One of the entries(either /dev/sda1 or /dev/sdb1 depending on the missing disk) would have their RaidDevice changed to faulty.
 
 ## LVM
 
