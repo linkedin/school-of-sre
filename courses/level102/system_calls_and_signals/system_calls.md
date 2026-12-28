@@ -61,7 +61,7 @@ If, in the interim, another process attempts to read these bytes of the file, th
 
 ## Debugging in Linux with strace
 
-*strace* is a tool used to trace the transition between user processes and the Linux kernel. Inorder to use the tool, we need ensure that it is installed in the system by running the command:
+*strace* is a tool used to trace the transition between user processes and the Linux kernel. In order to use the tool, we need to ensure that it is installed in the system by running the command:
 
 ```
 $ rpm -qa | grep -i strace
@@ -190,5 +190,5 @@ Apart from system calls, strace can be used to detect the files that are being a
 
 Strace can also be used to check if a program is hanging or stuck. When we have the trace, we can observe at which operation the program is stuck as well. Furthermore, as we go through the trace, we can also find errors(if there are any) to point out why the program is hung/stuck. Strace can be very helpful in finding the reason behind slow performance of a program.
 
-Alhough *strace* has the aforementioned uses to it, if you're running a trace in a production environment, strace is not a good choice.
+Although *strace* has the aforementioned uses to it, if you're running a trace in a production environment, strace is not a good choice.
 It introduces a substantial amount of overhead. According to a performance test conducted by Arnaldo Carvalho de Melo, a senior software engineer at Red Hat, the process traced using strace ran 173 times slower, which can be disastrous for a production environment.

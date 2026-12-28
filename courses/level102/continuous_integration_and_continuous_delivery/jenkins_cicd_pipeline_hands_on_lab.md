@@ -16,7 +16,7 @@ This hands-on is based on the Jenkins running on docker on your local workstatio
 * Ensure that your Docker for Windows installation is configured to run Linux Containers rather than Windows Containers. See the Docker documentation for instructions to switch to Linux containers.
 * [Refer](https://www.jenkins.io/doc/tutorials/build-a-java-app-with-maven/#on-windows) this to run and setup the Jenkins on docker.
 * Configure Jenkins with initial steps such as create an admin user etc. Follow Setup wizard.
-* If you have installed the Jenkins on your local workstation, make sure the maven tool is installed. Follow [this](https://maven.apache.org/install.html) to installl maven.
+* If you have installed the Jenkins on your local workstation, make sure the maven tool is installed. Follow [this](https://maven.apache.org/install.html) to install maven.
 
 ### Forking Sample java application:
 

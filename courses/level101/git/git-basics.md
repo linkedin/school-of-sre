@@ -220,7 +220,7 @@ $ cat .git/refs/heads/master
 
 Viola! Where `master` is pointing to is stored in a file. **Whenever git needs to know where master reference is pointing to, or if git needs to update where master points, it just needs to update the file above.** So when you create a new commit, a new commit is created on top of the current commit and the master file is updated with the new commit's ID.
 
-Similary, for `HEAD` reference:
+Similarly, for `HEAD` reference:
 
 ```bash
 $ cat .git/HEAD

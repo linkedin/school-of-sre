@@ -56,13 +56,13 @@ def shorten():
 
     hash_ = md5()
     hash_.update(payload["url"].encode())
-    digest = hash_.hexdigest()[:5]  # limiting to 5 chars. Less the limit more the chances of collission
+    digest = hash_.hexdigest()[:5]  # limiting to 5 chars. Less the limit more the chances of collision
 
     if digest not in mapping:
         mapping[digest] = payload["url"]
         return f"Shortened: r/{digest}\n"
     else:
-        # TODO: check for hash collission
+        # TODO: check for hash collision
         return f"Already exists: r/{digest}\n"
 
 

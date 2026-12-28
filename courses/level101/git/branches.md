@@ -13,7 +13,7 @@ $ git log --oneline --graph
 * df2fb7a adding file 1
 ```
 
-We create a branch called `b1`. Git log tells us that `b1` also points to the last commit (`7f3b00e`) but the `HEAD` is still pointing to `master`. If you remember, `HEAD` points to the commit/reference wherever you are checkout to. So if we checkout to `b1`, `HEAD` should point to that. Let's confirm:
+We create a branch called `b1`. Git log tells us that `b1` also points to the last commit (`7f3b00e`) but the `HEAD` is still pointing to `master`. If you remember, `HEAD` points to the commit/reference wherever you are checked out to. So if we checkout to `b1`, `HEAD` should point to that. Let's confirm:
 
 ```bash
 $ git checkout b1
@@ -129,7 +129,7 @@ $ git log --oneline --graph --all
 * df2fb7a adding file 1
 ```
 
-**Option 2: Rebase.** Now, instead of merging two branches which has a similar base (commit: `7f3b00e`), let us rebase branch `b1` on to current master. **What this means is take branch `b1` (from commit `7f3b00e` to commit `872a38f`) and rebase (put them on top of) master (`60dc441`).**
+**Option 2: Rebase.** Now, instead of merging two branches which have a similar base (commit: `7f3b00e`), let us rebase branch `b1` on to current master. **What this means is take branch `b1` (from commit `7f3b00e` to commit `872a38f`) and rebase (put them on top of) master (`60dc441`).**
 
 ```bash
 # Switch to b1

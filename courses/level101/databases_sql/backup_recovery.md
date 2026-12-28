@@ -94,7 +94,7 @@ This utility is installed separately from the MySQL server and is open source, p
   - **Cumulative** - After one full backup, the next backups will have changes post the full backup. For example, we took a full backup on Sunday, from Monday onwards every backup will have changes after Sunday; so, Tuesday’s backup will have Monday’s changes as well, Wednesday’s backup will have changes of Monday and Tuesday as well and so on.
   - **Differential** - After one full backup, the next backups will have changes post the previous incremental backup. For example, we took a full backup on Sunday, Monday will have changes done after Sunday, Tuesday will have changes done after Monday, and so on.
 
-![partial backups - differential and cummulative](images/partial_backup.png "Differential and Cumulative Backups")
+![partial backups - differential and cumulative](images/partial_backup.png "Differential and Cumulative Backups")
 
 Percona XtraBackup allows us to get both full and incremental backups as we desire. However, incremental backups take less space than a full backup (if taken per day) but the restore time of incremental backups is more than that of full backups.
 
@@ -114,7 +114,7 @@ Some other options
 
 - `--stream` - can be used to stream the backup files to standard output in a specified format. `xbstream` is the only option for now.
 - `--tmp-dir` - set this to a `tmp` directory to be used for temporary files while taking backups.
-- `--parallel` - set this to the number of threads that can be used to parallely copy data files to target directory.
+- `--parallel` - set this to the number of threads that can be used to copy data files in parallel to target directory.
 - `--compress` - by default - `quicklz` is used. Set this to have the backup in compressed format. Each file is a `.qp` compressed file and can be extracted by `qpress` file archiver.
 - `--decompress` - decompresses all the files which were compressed with the `.qp` extension. It will not delete the `.qp` files after decompression. To do that, use `--remove-original` along with this. Please note that the `decompress` option should be run separately from the `xtrabackup` command that used the compress option.
 

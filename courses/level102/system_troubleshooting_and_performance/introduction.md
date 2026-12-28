@@ -51,7 +51,7 @@ Its a continuous learning process, one learns it during :-
 
 From an SRE’s perspective, It is expected that they are aware of certain topics upfront to be able to troubleshoot problems around single or distributed systems.
 
-* Know your resources well, understand host specifications, liks CPU, Memory, Network, Disk etc.
+* Know your resources well, understand host specifications, like CPU, Memory, Network, Disk etc.
 * Understand system design and architecture.
 * Ensure important metrics are being collected/rendered properly.
 

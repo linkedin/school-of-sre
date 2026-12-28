@@ -68,7 +68,7 @@ DB - which may result in issues like hot keys and hot partitions. As
 with all other systems, an increase in load may result in worsening
 response times, resulting in inconsistent and potentially bad user
 experience. A simple solution here would be a cache layer - one that
-would return the user’s profile with posts without having to call the DB everytime.
+would return the user’s profile with posts without having to call the DB every time.
 
 ## Caching
 
@@ -111,9 +111,9 @@ idea to have a caching solution that understands Cache related HTTP
 headers. One example for our usecase can be when users search for a
 specific term in our application - if there is a frequent enough search
 for a user or a term, it might be more efficient to cache the responses
-for some duration rather than performing the search anew everytime.  
+for some duration rather than performing the search anew every time.  
   
-Let’s recap one of the goals - Atleast 50000 unique visitors should be
+Let’s recap one of the goals - At least 50000 unique visitors should be
 able to visit the site at any given time and view their feed. With the
 implementation of caching, we have removed one potential bottleneck -
 the DB. We also decomposed the monolith into smaller chunks that provide
@@ -122,7 +122,7 @@ horizontally scale the services needed for feed viewing and putting them
 behind a load balancer. Please recall the scaling concepts discussed in
 Phase 1 of this module.
 
-## Cache managment
+## Cache management
 <div class="callout callout-info">
 While caching sounds like a simple, easy solution for a hard problem, an
 even harder problem is to manage the cache efficiently. Like most things

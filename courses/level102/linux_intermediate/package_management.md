@@ -1,7 +1,7 @@
 # Package Management
 ## Introduction 
 
-One of the main features of any operating system is the ability to run other programs and softwares, and hence Package management comes into picture. Package management is a method of installing and maintaining software programs on any operating system.
+One of the main features of any operating system is the ability to run other programs and software, and hence Package management comes into picture. Package management is a method of installing and maintaining software programs on any operating system.
 
 ## Package
 

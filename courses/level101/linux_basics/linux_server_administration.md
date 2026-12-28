@@ -195,7 +195,7 @@ modern operating systems is to use `sudo` command for becoming a
 superuser. Using this way, a user has to enter his/her password and they
 need to be a part of the `sudo` group.
 
-**How to provide superpriveleges to other users ?**
+**How to provide superprivileges to other users ?**
 
 Let's first switch to the root user using `su` command. Do note that using
 the below command will need you to enter the password for the root user.

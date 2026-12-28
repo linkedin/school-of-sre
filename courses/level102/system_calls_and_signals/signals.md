@@ -78,8 +78,8 @@ The table below lists the signals 1 to 20. To get a full list of signals, you ca
 | SIGSTKFLT | 16 | Terminate  | Stack fault on math co-processor |
 | SIGCHLD | 17 | Ignore | Child stopped or terminated |
 | SIGCONT | 18 | Continue | Continue if stopped |
-| SIGSTOP | 19 | Stop | Stop process (can not be caught or ignore) |
-| SIGTSTP | 20 | Stop | Stop types at tty |
+| SIGSTOP | 19 | Stop | Stop process (can not be caught or ignored) |
+| SIGTSTP | 20 | Stop | Stop typed at tty |
 
 ## Sending signals to process
 
@@ -164,7 +164,7 @@ We see the below output:
 ```
 ^CYou pressed Ctrl+C!
 ```
-Everytime we press Ctrl+C, we just the see the above message and the program does not terminate. Inorder to terminate the program, you can press Ctrl+Z which sends the SIGSTOP signal whose default action is to stop the process. 
+Every time we press Ctrl+C, we just see the above message and the program does not terminate. In order to terminate the program, you can press Ctrl+Z which sends the SIGTSTP signal whose default action is to stop the process. 
 
 In the case of the signal handler, we define a function *signal_handler()* which prints “You pressed Ctrl+C!” and does not terminate the program. The handler is called with two arguments, the signal number and the current stack frame (None or a [frame object](https://docs.python.org/3/reference/datamodel.html#frame-objects)). *signal.signal()* allows defining custom handlers to be executed when a signal is received. Its two arguments are the signal number(name) you want to trap and the name of the signal handler.
 

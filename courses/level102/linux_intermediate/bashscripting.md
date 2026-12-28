@@ -35,7 +35,7 @@ Taking standard input using the `read` command and working with variables in bas
 
 #We will take standard input
 #Will list all files at the path
-#We will concate variable and string
+#We will concatenate variable and string
 
 echo "Enter the path"
 read path
@@ -229,7 +229,7 @@ log_backup(){
 		fi
 		tar --create --listed-incremental=$3 --verbose --verbose --file="${backup_dir}incremental-${time_stamp}.tar" $2
 		if [ $? -eq 0 ]; then
-			echo "Incremental backup succesful at '${backup_dir}incremental-${time_stamp}.tar'"
+			echo "Incremental backup successful at '${backup_dir}incremental-${time_stamp}.tar'"
 		else
 			echo "Incremental Backup Failure"
 		fi
